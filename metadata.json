@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de Diárias de Motorista",
+  "description": "Uma aplicação para calcular as diárias de motoristas com base em seus registros de jornada e regras de pagamento configuráveis por filial.",
+  "requestFramePermissions": []
+}
